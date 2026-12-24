@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AMUU - My Favourite Universe ❤️</title>
+
+    <link rel="stylesheet" href="amuu.css">
+</head>
+
+<body>
+
+    <canvas id="stars"></canvas>
+
+    <!-- INTRO -->
+    <section id="intro" class="screen active">
+
+        <div class="heart">❤️</div>
+
+        <h1>AMUUU</h1>
+
+        <p>Somewhere in my universe...</p>
+
+        <button onclick="enterUniverse()">
+            Enter My Universe ✨
+        </button>
+
+    </section>
+
+
+    <!-- MAIN -->
+    <section id="main" class="screen">
+
+        <h1 class="glow">Welcome, Amuuu ❤️</h1>
+
+        <p class="subtitle">
+            I made a little universe just for you.
+        </p>
+
+        <div class="menu">
+
+            <button onclick="showSection('story')">
+                🌙 Our Little Story
+            </button>
+
+            <button onclick="showSection('reasons')">
+                💗 Why You're Special
+            </button>
+
+            <button onclick="showSection('memories')">
+                📸 Beautiful Memories
+            </button>
+
+            <button onclick="showSection('letter')">
+                💌 A Letter For You
+            </button>
+
+            <button onclick="showSection('final')">
+                🎆 One Last Surprise
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- STORY -->
+    <section id="story" class="screen">
+
+        <h1>Our Little Story 🌙</h1>
+
+        <p id="storyText"></p>
+
+        <button onclick="showSection('main')">
+            Back to Universe
+        </button>
+
+    </section>
+
+
+    <!-- REASONS -->
+    <section id="reasons" class="screen">
+
+        <h1>Why You're Special ❤️</h1>
+
+        <div class="reason-card">
+            <p id="reasonText">
+                Click below to discover...
+            </p>
+        </div>
+
+        <button onclick="nextReason()">
+            Tell me another reason 💗
+        </button>
+
+        <button onclick="showSection('main')">
+            Back
+        </button>
+
+    </section>
+
+
+    <!-- MEMORIES -->
+    <section id="memories" class="screen">
+
+        <h1>Our Beautiful Memories 📸</h1>
+
+        <div class="gallery">
+
+            <img src="c:\Users\SAICHARAN\Favorites\Downloads\6064497193957575770_121.jpg"
+                 alt="Special memory one">
+
+            <img src="c:\Users\SAICHARAN\Favorites\Downloads\amuu.jpg"
+                 alt="Special memory two">
+
+            <img src="c:\Users\SAICHARAN\Favorites\Downloads\6246962239508696610_121.jpg"
+                 alt="Special memory three">
+
+        </div>
+
+        <p>
+            Every little moment has a story.
+            And some stories are unforgettable. ❤️
+        </p>
+
+        <button onclick="showSection('main')">
+            Back
+        </button>
+
+    </section>
+
+
+    <!-- LOVE LETTER -->
+    <section id="letter" class="screen">
+
+        <h1>A Letter From My Heart 💌</h1>
+
+        <div class="letter-box">
+
+            <p id="letterText"></p>
+
+        </div>
+
+        <button onclick="showSection('main')">
+            Back
+        </button>
+
+    </section>
+
+
+    <!-- FINAL -->
+    <section id="final" class="screen">
+
+        <h1>Happy New Year, Amuuu! 🎆</h1>
+
+        <div class="big-heart">❤️</div>
+
+        <p>
+            A new year, new memories,
+            and hopefully more beautiful moments together.
+        </p>
+
+        <h2>Can we make some beautiful memories together?</h2>
+
+        <button onclick="showAnswer('yes')">
+            ❤️ I'd love that!
+        </button>
+
+        <button onclick="showAnswer('time')">
+            🌸 I need more time
+        </button>
+
+        <p id="answer"></p>
+
+        <canvas id="fireworks"></canvas>
+
+        <button onclick="showSection('main')">
+            Explore Again ✨
+        </button>
+
+    </section>
+
+
+    <audio id="music" loop>
+        <source src="c:\Users\SAICHARAN\Favorites\Downloads\amuu.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="amuu.js"></script>
+
+</body>
+</html>
