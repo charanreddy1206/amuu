@@ -109,19 +109,28 @@ button:hover {
 }
 
 .gallery {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    display: grid;
+    grid-template-columns: 1fr;
     gap: 15px;
+    width: 100%;
+    padding: 10px;
+    box-sizing: border-box;
 }
 
 .gallery img {
-    width: min-height(100%, 220px);
-    height: 150px;
-    object-fit: cover;
-    border-radius: 15px;
-    border: 2px solid #bd65ff;
-    transition: 0.3s;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    object-fit: contain;
+    display: block;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    .gallery img {
+        width: 100%;
+        height: auto;
+    }
 }
 
 .gallery img:hover {
