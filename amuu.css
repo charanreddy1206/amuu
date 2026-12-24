@@ -133,13 +133,14 @@ button:hover {
 }
 
 .gallery img {
-    display: block !important;
-    width: 100% !important;
-    max-width: 100% !important;
+    display: block;
+    width: 100%;
+    max-width: 100%;
     height: auto !important;
     object-fit: contain !important;
-    margin: 10px auto !important;
-    box-sizing: border-box;
+    object-position: center;
+    margin: 15px auto;
+    border-radius: 12px;
 }
 
 .letter-box {
