@@ -117,24 +117,23 @@ button:hover {
     box-sizing: border-box;
 }
 
-.gallery img {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
-    object-fit: contain;
-    display: block;
-    border-radius: 12px;
-}
 
-@media (max-width: 600px) {
+   @media (max-width: 480px) {
+    .screen {
+        padding: 35px 10px;
+    }
+
+    .gallery {
+        width: 100%;
+        padding: 5px;
+    }
+
     .gallery img {
         width: 100%;
+        max-width: 100%;
         height: auto;
+        object-fit: contain;
     }
-}
-
-.gallery img:hover {
-    transform: scale(1.05);
 }
 
 .letter-box {
